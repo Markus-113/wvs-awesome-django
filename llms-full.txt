@@ -150,6 +150,7 @@ _For a complete listing of all available packages, see [Django Packages](https:/
 - [django-formtools](https://github.com/django-commons/django-formtools) - For form previous and multistep forms, previously part of Django until 1.8.
 - [django-widget-tweaks](https://github.com/django-commons/django-widget-tweaks) - Tweak form field rendering in templates.
 - [django-autocomplete-light](https://github.com/yourlabs/django-autocomplete-light) - Add autocompletion to forms.
+- [django-select2](https://github.com/codingjoe/django-select2) - Custom autocomplete fields for Django.
 
 ### Full-stack frameworks
 - [Django LiveView](https://github.com/Django-LiveView/liveview) - Framework for creating dynamic, reactive interfaces server-side with Django templates. Real-time updates via WebSocket with decorator-based handlers.
@@ -184,6 +185,7 @@ _For a complete listing of all available packages, see [Django Packages](https:/
 ### Monitoring
 - [django-prometheus](https://github.com/django-commons/django-prometheus) - Export Django monitoring metrics to Prometheus.
 - [django-mixin](https://github.com/adinhodovic/django-mixin) - Monitoring mixin for Django-prometheus. A set of Grafana dashboards and Prometheus rules for Django.
+- [django-health-check](https://github.com/codingjoe/django-health-check) - Pluggable health checks for Django applications.
 
 ### Mailing
 - [django-pony-express](https://github.com/ambient-innovation/django-pony-express) - Class-based emails including a test suite for Django.
@@ -253,6 +255,7 @@ _For a complete listing of all available packages, see [Django Packages](https:/
 - [huey](https://github.com/coleifer/huey) - A little task queue for Python, with Django support including the new `django.tasks` API.
 - [django-ox](https://github.com/oxpull/django-ox) - Database-backed worker for Django's Tasks framework, with transactional enqueue, retries, recurring tasks, and no broker to run.
 - [django-absurd](https://github.com/lincolnloop/django-absurd) - Django integration for Absurd, a Postgres-native durable workflow system.
+- [django-crontask](https://github.com/codingjoe/django-crontask) - Cron style scheduler for asynchronous tasks in Django.
 
 ### Templates
 - [django-components](https://github.com/django-components/django-components/) - A way to create simple reusable template components in Django.
